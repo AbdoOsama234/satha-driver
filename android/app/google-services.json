@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1050493665384",
+    "project_id": "satha-424c1",
+    "storage_bucket": "satha-424c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1050493665384:android:86809880b318e2d12cfbdd",
+        "android_client_info": {
+          "package_name": "com.example.satha_driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8SPm0TNZYE9WXQ7x1DkmUvo6iK2GlKXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1050493665384:android:f37a62db941bd9962cfbdd",
+        "android_client_info": {
+          "package_name": "com.example.satha_user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8SPm0TNZYE9WXQ7x1DkmUvo6iK2GlKXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

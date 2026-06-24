@@ -1,0 +1,110 @@
+lib/
+├── core/
+│   ├── constants/
+│   │   ├── api_endpoints.dart
+│   │   ├── app_colors.dart
+│   │   └── app_strings.dart
+│   ├── network/
+│   │   ├── api_error.dart
+│   │   ├── api_exception.dart
+│   │   ├── api_service.dart
+│   │   └── dio_client.dart
+│   ├── services/
+│   │   ├── firebase_service.dart
+│   │   ├── location_service.dart
+│   │   └── notification_service.dart
+│   ├── utils/
+│       ├── pref_helper.dart
+│       └── validator.dart
+├── features/
+│   ├── auth/
+│   │   ├── data/
+│   │   │   ├── auth_model.dart
+│   │   │   └── auth_repo.dart
+│   │   ├── logic/
+│   │   │   └── auth_cubit.dart
+│   │   ├── views/
+│   │       ├── driver_login_view.dart
+│   │       └── signup_view.dart
+│   ├── driver/
+│   │   ├── data/
+│   │   │   └── driver_repo.dart
+│   │   ├── logic/
+│   │   │   ├── driver_cubit.dart
+│   │   │   └── driver_state.dart
+│   │   ├── models/
+│   │   │   ├── driver_model.dart
+│   │   │   ├── tow_order_model.dart
+│   │   │   └── trip_data_model.dart
+│   │   ├── view/
+│   │   │   ├── capture_images_view.dart
+│   │   │   ├── driver_home_view.dart
+│   │   │   ├── full_map_view.dart
+│   │   │   ├── google_map_view.dart
+│   │   │   └── trip_details_view.dart
+│   │   ├── widgets/
+│   │       ├── Fake_Map.dart
+│   │       ├── Swipe_to_Start.dart
+│   │       ├── count_badge.dart
+│   │       ├── day_section.dart
+│   │       ├── driver_header.dart
+│   │       └── trip_card.dart
+│   ├── earnings/
+│   │   ├── view/
+│   │       └── earnings_view.dart
+│   ├── notifications/
+│   │   ├── view/
+│   │   │   └── notifications_view.dart
+│   │   ├── widgets/
+│   │       └── notification_icon_button.dart
+│   ├── onboarding/
+│   │   ├── view/
+│   │       └── driver_onboarding_view.dart
+│   ├── orders/
+│   │   ├── logic/
+│   │   │   ├── driver_orders_cubit.dart
+│   │   │   └── driver_orders_state.dart
+│   │   ├── model/
+│   │   │   ├── order_model.dart
+│   │   │   └── order_status.dart
+│   │   ├── view/
+│   │   │   ├── order_view.dart
+│   │   │   └── trip_details_view.dart
+│   │   ├── widgets/
+│   │       └── swipe_to_start.dart
+│   ├── profile/
+│   │   ├── view/
+│   │   │   └── driver_profile_view.dart
+│   │   ├── widgets/
+│   │       └── driver_info_card.dart
+│   ├── support/
+│   │   ├── view/
+│   │       └── support_view.dart
+│   ├── tracking/
+│       ├── view/
+│       │   └── driver_live_map_view.dart
+│       ├── widgets/
+│           └── navigation_panel.dart
+├── root/
+│   ├── logic/
+│   │   ├── root_cubit.dart
+│   │   └── root_state.dart
+│   └── driver_root_view.dart
+├── shared/
+│   ├── custom_button.dart
+│   ├── custom_snack.dart
+│   ├── custom_text.dart
+│   └── custom_txtfield.dart
+├── widgets_tania/
+│   ├── active_order_card.dart
+│   ├── driver_status_header.dart
+│   ├── history_order_card.dart
+│   ├── order_status_chip.dart
+│   └── order_status_ext.dart
+├── custom_btn.dart
+├── custom_text.dart
+├── custom_txtfield.dart
+├── favorite_button.dart
+├── firebase_options.dart
+├── main.dart
+└── root.dart
